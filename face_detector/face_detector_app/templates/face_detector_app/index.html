@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{% endblock %}
+
+{% block content%}
+    <h1>Real-Time Face Detection</h1>
+    <img src="{% url 'video_feed' %}" width="640" height="480" />
+    <p>Press Ctrl+C in the terminal to stop the server.</p>
+{% endblock %}
